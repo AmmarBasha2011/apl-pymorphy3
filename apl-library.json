@@ -1,0 +1,18 @@
+{
+  "name": "pymorphy3",
+  "version": "1.0.0",
+  "title": "مكتبة pymorphy3 للغة APL",
+  "description": "التحليل الصرفي. كلمات عربية للغة APL تلف حزمة pymorphy3.",
+  "entry": "pymorphy3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymorphy3"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymorphy3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymorphy3"
+}
