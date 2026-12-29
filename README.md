@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pymorphy3 للغة APL
 
 التحليل الصرفي. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymorphy3`.
